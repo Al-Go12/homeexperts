@@ -3,6 +3,7 @@ import Hero from "@/components/homepage/hero";
 import Reviews from "@/components/homepage/reviews";
 import Services from "@/components/homepage/services";
 import Stats from "@/components/homepage/stats";
+import WhoWeAre from "@/components/homepage/who-we-are";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <Hero />
       <Stats />
       <Services />
+      <WhoWeAre />
 
       <Blogs />
     </>
